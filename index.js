@@ -1,14 +1,14 @@
 const firstCard = document.querySelector('.products__item');
 const colorButton = document.querySelector('.btn-color');
 colorButton.addEventListener('click', function() {
-firstCard.style.backgroundColor = '#86e7d7';
+  firstCard.style.backgroundColor = '#86e7d7';
 });
 
-const AllCards = document.querySelectorAll('.products__item');
+const allCards = document.querySelectorAll('.products__item');
 const colorButtonAll = document.querySelector('.btn-color-all');
 colorButtonAll.addEventListener('click', function() {
   AllCards.forEach(function(card) {
-  card.style.backgroundColor = 'lightcoral';
+    card.style.backgroundColor = 'lightcoral';
   });
 });
 
@@ -18,7 +18,7 @@ function askAndOpenGoogle() {
     window.open('https://www.google.com');
   } else {
     console.log('Пользователь остался на странице.');
-}
+  }
 }
 const googleButton = document.querySelector('.btn-google');
 googleButton.addEventListener('click', askAndOpenGoogle);
