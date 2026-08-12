@@ -7,7 +7,7 @@ colorButton.addEventListener('click', function() {
 const allCards = document.querySelectorAll('.products__item');
 const colorButtonAll = document.querySelector('.btn-color-all');
 colorButtonAll.addEventListener('click', function() {
-  AllCards.forEach(function(card) {
+  allCards.forEach(function(card) {
     card.style.backgroundColor = 'lightcoral';
   });
 });
